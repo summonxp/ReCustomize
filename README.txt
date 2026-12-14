@@ -1,4 +1,4 @@
-CustomizationF5 - First public release v0.43 (beta)
+CustomizationF5 - First public release v1.0.0
 
 Customize your existing character with the original character creator, live
 appearance updates, full-body/face camera views, voice preview and portable presets.
