@@ -51,7 +51,7 @@ Ctrl+Alt+F5: restore appearance captured before this editor opening.
 BETA NOTES
 Back up your save before testing. This release was developed for local gameplay;
 online/multiplayer use is untested. Future game updates may require a mod update.
-Finish/HUD/input restoration has been revised; the final v0.43 refactor still needs
+Finish/HUD/input restoration has been revised; the final v1.0.0 refactor still needs
 in-game confirmation. Lua syntax, preset validation/storage and cleanup regression
 checks pass. Testing cannot guarantee compatibility with every other mod/runtime.
 If a problem occurs, preserve ue4ss\UE4SS.log before restarting and include the
